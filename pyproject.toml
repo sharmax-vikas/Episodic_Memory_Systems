@@ -1,0 +1,25 @@
+[project]
+name = "episodic-memory-systems"
+version = "0.1.0"
+description = "Episodic Memory Systems: store episodes, learn from outcomes, recognize patterns, and experience replay."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "You" }]
+dependencies = [
+  "google-generativeai>=0.7.2",
+  "python-dotenv>=1.0.1",
+  "numpy>=1.26",
+  "streamlit>=1.33"
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv]
+# uv will read dependencies from [project] and create a venv with `uv sync`
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
